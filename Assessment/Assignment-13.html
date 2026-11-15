@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Rowspan and Colspan(Timetable)</title>
+    <style>
+        table,tr,th,td{
+            border:1px solid black;
+            border-collapse:collapse;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Weekly Timetable</caption>
+
+        <tr>
+            <th>Day</th>
+            <th>9-10</th>
+            <th>10-11</th>
+            <th>11-12</th>
+        </tr>
+        <tr>
+            <td>Mon</td>
+            <td align="center">Maths</td>
+            <td>HTML</td>
+            <td rowspan="2" align="center" >Web Lab</td>
+        </tr>
+        <tr>
+            <td>Tue</td>
+            <td>DBMS</td>
+            <td align="center">OS</td>
+        </tr>
+        <tr>
+            <td>Wed</td>
+            <td colspan="3" align="center">Seminar</td>
+        </tr>
+
+    </table>
+
+    
+</body>
+</html>
