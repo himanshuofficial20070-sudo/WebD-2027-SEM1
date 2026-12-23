@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    </head>
+<body>
+    <h1 align="center"><u>Registration Form</u></h1>
+    <hr>
+    <form action="submit.html" method="post" target="" name="registration Form">
+<!-- first name -->
+        <label for="First name">First name:</label>
+        <input type="text" id="First name" maxlength="50" minlength="5" placeholder="Enter your first name" required><br><br>
+<!-- last name -->
+        <label for="Last name">Last name:</label>
+        <input type="text" id="Last name" maxlength="50" minlength="5" placeholder="Enter your last name" required><br><br>
+        <!-- age  -->
+        <label for="Age">Age:</label>
+        <input type="number" id="age" min="16" max="110" placeholder="19" required><br><br>
+<!-- phone number -->
+        <label for="Phone number" title="Phone number">Phone number:</label>
+        <input type="tel" id="Phone number" maxlength="12" minlength="2" placeholder="Enter your mobile number " required><br><br>
+        <!-- email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" maxlength="100" minlength="5" placeholder="Enter your email" required><br><br>
+    <!-- Gender -->
+    <label for="male">Male</label> 
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="female">Female</label>  
+    <input type="radio" id="female" name="gender" value="female" required><br><br>
+    <!-- stream -->
+    <label for="stream">Stream:</label>
+    <select id="stream" name="stream" required>
+        <option value="">Choose a stream</option>
+        <option value="PCM">PCM</option>
+        <option value="ARTS">ARTS</option>
+        <option value="PCB">PCB</option></select><br><br>
+        <!--password  -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" maxlength="15" minlength="8" placeholder="Enter your password" required><br><br>
+        <!-- Hobbies -->
+        <label for="hobbies">Hobbies:</label>
+        <textarea id="hobbies" maxlength="100" minlength="5" placeholder="Enter your hobbies" cols="20" rows="5" required></textarea><br><br>
+        <!-- Submit button -->
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+    </form>
+</body> 
+    
+
+</html>

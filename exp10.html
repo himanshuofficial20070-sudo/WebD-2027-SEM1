@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase Navbar</title>
+<style>
+        body {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            background-color: #222;
+            padding: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.7em;
+        }
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+        }
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        main {
+            padding: 0 1em;
+        }
+    </style>
+</head>
+<body>
+<nav>
+  <div class="logo">ShopEase</div>
+  <div class="menu">
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Categories</a>
+    <a href="#">Deals</a>
+    <a href="#">Contact</a>
+  </div>
+  <div>
+    <a href="#">Cart &#128722;</a>
+    <a href="#">Login</a>
+  </div>
+</nav>
+<main>
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
+</main>
+<br><br><br><br>
+<p><b>Submitted by:</b><br>
+Himanshu Sharma<br>
+Admission No.: 2026B01011120</p>
+</body>
+</html>

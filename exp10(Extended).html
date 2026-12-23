@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Navbar</title>
+    <style>
+        body {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            background-color: #222;
+            padding: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.7em;
+        }
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+        }
+        #toggle {
+            display: none;
+        }
+        .hamburger {
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        .menu {
+            display: none;
+            order: 1;
+            width: 100%;
+            flex-direction: column;
+            align-items: center;
+            background-color: #333;
+        }
+        #toggle:checked ~ .menu {
+            display: flex;
+        }
+        main {
+            padding: 0 1em;
+        }
+        @media (min-width: 768px) {
+            .hamburger {
+                display: none;
+            }
+            .menu {
+                display: flex;
+                order: 0;
+                width: auto;
+                flex-direction: row;
+                background: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><b>ShopEase</b></div>
+        <input type="checkbox" id="toggle">
+        <label for="toggle" class="hamburger">&#9776;</label>
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+        <div>
+            <a href="#"><b>Cart &#128722;</b></a>
+            <a href="#"><b>Login</b></a>
+        </div>
+    </nav>
+    <main>
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+    <br><br><br><br>
+    <p><b>Submitted by:</b><br>
+        Himanshu Sharma<br>
+        Admission No.: 2026B01011120</p>
+</body>
+</html>
