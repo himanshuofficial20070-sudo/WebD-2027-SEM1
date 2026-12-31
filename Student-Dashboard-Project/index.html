@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Notes 1.3.2: HTML page structure (head holds information about the page) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="College Student Dashboard of Himanshu, B.Tech CSE student at ABES Engineering College - Web Designing Workshop-I project">
+    <title>College Student Dashboard</title>
+    <!-- Notes 3.8.2: External CSS is linked with the link element -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =====================================================
+         HEADER + NAVIGATION
+         Notes 1.3.3: semantic tags (header, nav, main, section, article, footer)
+         Notes 1.5.7: navigation menu = nav > ul > li > a
+         Notes 1.8: aria-label on nav for accessibility
+         ===================================================== -->
+    <header>
+        <div class="logo">ABES Student Dashboard</div>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#attendance">Attendance</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- =====================================================
+             HOME
+             Notes 1.4: headings and paragraphs
+             Notes 1.6.3: formatting elements (strong, em, mark, u, small)
+             Notes 1.6.4: special characters (&amp; &nbsp; &copy;)
+             Notes 1.7.0: quotation and citation (blockquote, cite)
+             Notes 4.0.2: inline-block  |  Notes 4.0.3 and 4.0.4: float and clear
+             ===================================================== -->
+        <section id="home" class="hero">
+            <h1 id="main-title">Welcome, Himanshu!</h1>
+
+            <p>
+                This is my <strong>College Student Dashboard</strong>.
+                It shows my <em>profile</em>, <u>subjects</u>, timetable, attendance
+                and notices for <mark>Semester&nbsp;1</mark> at ABES Engineering College.
+                It is made with only HTML &amp; CSS.
+            </p>
+
+            <blockquote cite="https://www.abes.ac.in">
+                Integrity &ndash; We believe in doing things right when no one is watching.
+            </blockquote>
+            <p><small>&mdash; <cite>ABES Engineering College, Values</cite></small></p>
+
+            <!-- Four boxes in one row: display inline-block -->
+            <div>
+                <div class="stat-box"><span class="stat-number">13</span> Subjects &amp; Labs</div>
+                <div class="stat-box"><span class="stat-number">1st</span> Semester</div>
+                <div class="stat-box"><span class="stat-number">90.05%</span> Attendance</div>
+                <div class="stat-box"><span class="stat-number">5</span> Notices</div>
+            </div>
+
+            <!-- Two boxes side by side: float -->
+            <div class="info-box">
+                <h3>Student Overview</h3>
+                <ul>
+                    <li><strong>Name:</strong> Himanshu</li>
+                    <li><strong>Roll No:</strong> 2026B01011120</li>
+                    <li><strong>Course:</strong> B.Tech CSE</li>
+                    <li><strong>Section:</strong> CSE&nbsp;7</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>Important Dates</h3>
+                <ul>
+                    <li><strong>21-28 Dec:</strong> Make-up / PUE theory exam</li>
+                    <li><strong>25 Dec:</strong> Christmas Day (holiday)</li>
+                    <li><strong>01 Jan:</strong> New Year (holiday)</li>
+                    <li><strong>04 Jan:</strong> End term exams begin (tentative)</li>
+                </ul>
+            </div>
+
+            <!-- clear: stops the next content from wrapping around the floated boxes -->
+            <div class="clear"></div>
+        </section>
+
+
+        <!-- =====================================================
+             PROFILE
+             Notes 1.6.1: image with src, alt, width, height
+             Notes 4.0.3: float - text wraps around the image
+             Notes 1.5.2: description list (dl, dt, dd)
+             Notes 4.1: flexbox cards
+             Notes 1.7.0: abbr and address elements
+             ===================================================== -->
+        <section id="profile">
+            <h2>Student Profile</h2>
+
+            <article class="about">
+                <img src="C:\Users\ASUS\OneDrive\Desktop\WebD Sem-1\Himanshu Sharma.jpeg" alt="Profile picture of Himanshu" width="120" height="120" class="profile-photo">
+                <h3>About Me</h3>
+                <p>
+                    I am Himanshu, a first-year
+                    <abbr title="Bachelor of Technology">B.Tech</abbr> student in
+                    <abbr title="Computer Science and Engineering">CSE</abbr>
+                    (Section CSE&nbsp;7) at ABES Engineering College, Ghaziabad.
+                </p>
+                <p>
+                    This dashboard is my project for <strong>Web Designing Workshop-I
+                    (25VA151)</strong>. I used HTML for the structure of the page and CSS
+                    for colours, layout and responsive design.
+                </p>
+            </article>
+
+            <div class="clear"></div>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Academic Details</h3>
+                    <dl>
+                        <dt>College</dt>
+                        <dd>ABES Engineering College, Ghaziabad</dd>
+                        <dt>Department</dt>
+                        <dd>Applied Sciences &amp; Humanities</dd>
+                        <dt>Roll Number</dt>
+                        <dd>2501331234</dd>
+                    </dl>
+                </article>
+
+                <article class="card">
+                    <h3>Class Details</h3>
+                    <dl>
+                        <dt>Course</dt>
+                        <dd>B.Tech CSE</dd>
+                        <dt>Section</dt>
+                        <dd>CSE&nbsp;7</dd>
+                        <dt>Semester</dt>
+                        <dd>1st (Odd Semester 2026-27)</dd>
+                        <dt>Class Rooms</dt>
+                        <dd>RJ-105, RJ-106</dd>
+                    </dl>
+                </article>
+
+                <article class="card">
+                    <h3>Contact Details</h3>
+                    <address>
+                        Email: <a href="mailto:himanshu.26b01011120@abes.ac.in">himanshu.26b01011120@abes.ac.in</a><br>
+                        Website: <a href="https://www.abes.ac.in" target="_blank">www.abes.ac.in</a>
+                    </address>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             SUBJECTS
+             Notes 4.1: flexbox (flex-direction, justify-content, flex-wrap)
+             Notes 4.3: media queries, mobile-first design
+             Notes 1.5: ordered, unordered, nested, mixed and description lists
+             ===================================================== -->
+        <section id="subjects">
+            <h2>My Subjects</h2>
+            <p>6 theory subjects and 7 labs / workshops in Semester&nbsp;1.</p>
+
+            <div class="cards">
+                <article class="subject">
+                    <small>25AS101</small>
+                    <h3>Applied Physics</h3>
+                    <p>Faculty: VS</p>
+                </article>
+                <article class="subject">
+                    <small>25AS102</small>
+                    <h3>Linear Algebra and Statistics</h3>
+                    <p>Faculty: MR</p>
+                </article>
+                <article class="subject">
+                    <small>25AS103</small>
+                    <h3>Environment &amp; Sustainability</h3>
+                    <p>Faculty: DSH</p>
+                </article>
+                <article class="subject">
+                    <small>25CS101</small>
+                    <h3>Programming in C++</h3>
+                    <p>Faculty: ARS</p>
+                </article>
+                <article class="subject">
+                    <small>25EL101</small>
+                    <h3>Basics of Electrical Engg.</h3>
+                    <p>Faculty: SM</p>
+                </article>
+                <article class="subject">
+                    <small>25AI101</small>
+                    <h3>Essentials of AI</h3>
+                    <p>Faculty: RS</p>
+                </article>
+                <article class="subject lab">
+                    <small>25CS151</small>
+                    <h3>Programming in C++ Lab</h3>
+                    <p>Faculty: ARS, NIV</p>
+                </article>
+                <article class="subject lab">
+                    <small>25AS151</small>
+                    <h3>Physics Lab</h3>
+                    <p>Faculty: VS, AKP</p>
+                </article>
+                <article class="subject lab">
+                    <small>25EL151</small>
+                    <h3>Basic Electrical Engg. Lab</h3>
+                    <p>Faculty: SM, IR</p>
+                </article>
+                <article class="subject lab">
+                    <small>25ME152</small>
+                    <h3>CAD Lab</h3>
+                    <p>Faculty: PSA, DAS</p>
+                </article>
+                <article class="subject lab">
+                    <small>25VA151</small>
+                    <h3>Web Designing Workshop-1</h3>
+                    <p>Faculty: DDH</p>
+                </article>
+                <article class="subject lab">
+                    <small>25EC151</small>
+                    <h3>Electronics Engg. Workshop</h3>
+                    <p>Faculty: not in timetable</p>
+                </article>
+                <article class="subject lab">
+                    <small>25MM101</small>
+                    <h3>Mentor-Mentee</h3>
+                    <p>Faculty: MR, ARS, RSA</p>
+                </article>
+            </div>
+
+            <div class="cards">
+                <!-- Mixed list: ordered list (ol) with unordered lists (ul) inside it -->
+                <div class="card list-card">
+                    <h3>Course Structure</h3>
+                    <ol>
+                        <li>Theory Subjects
+                            <ul>
+                                <li>Applied Physics</li>
+                                <li>Linear Algebra and Statistics</li>
+                                <li>Environment &amp; Sustainability</li>
+                                <li>Programming in C++</li>
+                                <li>Basics of Electrical Engg.</li>
+                                <li>Essentials of AI</li>
+                            </ul>
+                        </li>
+                        <li>Labs &amp; Workshops
+                            <ul>
+                                <li>C++ Lab, Physics Lab, Electrical Lab</li>
+                                <li>CAD Lab, Web Designing, Electronics Workshop</li>
+                                <li>Mentor-Mentee</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- Description list: dt = term, dd = description -->
+                <div class="card list-card">
+                    <h3>Faculty Initials</h3>
+                    <dl>
+                        <dt>VS</dt><dd>Dr. Vikash Singh</dd>
+                        <dt>MR</dt><dd>Dr. Mohit Rastogi</dd>
+                        <dt>DSH</dt><dd>Dr. Divyanshi Sharma</dd>
+                        <dt>ARS</dt><dd>Mr. Ankur Sharma</dd>
+                        <dt>SM</dt><dd>Mr. Sumit Maheshwari</dd>
+                        <dt>RS</dt><dd>Mr. Rahul Singh</dd>
+                        <dt>DDH</dt><dd>Dr. Deepti Deshmukh</dd>
+                        <dt>NIV</dt><dd>Mr. Nivesh</dd>
+                        <dt>AKP</dt><dd>Mr. Akhilesh Kumar Pandey</dd>
+                        <dt>IR</dt><dd>Ms. Isha Rajput</dd>
+                        <dt>PSA</dt><dd>Dr. Pragya Sharma</dd>
+                        <dt>DAS</dt><dd>Dr. Abhishek Saxena</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             TIMETABLE
+             Notes 2.0: table, tr, th, td, caption, thead, tbody
+             Notes 2.1: colspan (labs take 2 slots) and rowspan (LUNCH takes 5 days)
+             Notes 2.2: nested table (a table inside a td)
+             Notes 2.2.1: accessibility - scope, caption, aria-describedby
+             ===================================================== -->
+        <section id="timetable">
+            <h2>Class Timetable</h2>
+            <p id="timetable-info">
+                Weekly schedule for B.Tech Semester&nbsp;I / CSE-7, Monday to Friday
+                (effective 08.12.2026). Letters are faculty initials; the last part is the room.
+            </p>
+
+            <div class="table-wrapper">
+                <table class="timetable" aria-describedby="timetable-info">
+                    <caption>Class Time Table - B.Tech, Semester I / CSE-7</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day</th>
+                            <th scope="col">I<br>8:50-9:40</th>
+                            <th scope="col">II<br>9:40-10:30</th>
+                            <th scope="col">III<br>10:40-11:30</th>
+                            <th scope="col">IV<br>11:30-12:20</th>
+                            <th scope="col">V<br>12:20-1:10</th>
+                            <th scope="col">VI<br>1:10-2:00</th>
+                            <th scope="col">VII<br>2:00-2:50</th>
+                            <th scope="col">VIII<br>2:50-3:40</th>
+                            <th scope="col">IX<br>3:40-4:30</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- rowspan="5": LUNCH cell stretches down over all 5 days -->
+                        <!-- colspan="2": a lab takes two time slots -->
+                        <tr>
+                            <th scope="row" class="day">Monday</th>
+                            <td>25AS103<br><small>DSH, RJ-106</small></td>
+                            <td>25AS102<br><small>MR, RJ-106</small></td>
+                            <td colspan="2" class="lab-slot">25ME152 CAD Lab<br><small>PSA, DAS, RJ-109</small></td>
+                            <td rowspan="5" class="lunch">LUNCH</td>
+                            <td>25AS102<br><small>MR, BP, RJ-106</small></td>
+                            <td>25EL101<br><small>SM, RJ-106</small></td>
+                            <td>25AS101<br><small>VS, RJ-106</small></td>
+                            <td>25CS101<br><small>ARS, RJ-106</small></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="day">Tuesday</th>
+                            <td>25AS101<br><small>VS, RJ-106</small></td>
+                            <td>25EL101<br><small>SM, RJ-106</small></td>
+                            <td>25VA101<br><small>DDH, RJ-106</small></td>
+                            <td>25AS102<br><small>MR, RJ-106</small></td>
+                            <td colspan="2" class="lab-slot">25CS151 C++ Lab<br><small>ARS, NIV, RJ-204</small></td>
+                            <td>25AS102<br><small>MR, RJ-106</small></td>
+                            <td>25AI101<br><small>RS, RJ-106</small></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="day">Wednesday</th>
+                            <td colspan="2" class="lab-slot">25AS151 Physics Lab<br><small>VS, AKP, KC-310</small></td>
+                            <td>25AS102<br><small>MR, RJ-105</small></td>
+                            <td>25AS101<br><small>VS, RJ-105</small></td>
+                            <td>25EL101<br><small>SM, RJ-105</small></td>
+                            <td>25CS101<br><small>ARS, RJ-105</small></td>
+                            <td class="mentor">Mentor-Mentee<br><small>MR, ARS, RSA, RJ-105</small></td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="day">Thursday</th>
+                            <td>25EL101<br><small>SM, RJ-106</small></td>
+                            <td>25AS101<br><small>VS, RJ-106</small></td>
+                            <td>25AS103<br><small>DSH, RJ-106</small></td>
+                            <td>25CS101<br><small>ARS, RJ-106</small></td>
+                            <td>25AS102<br><small>MR, RJ-105</small></td>
+                            <td>25AI101<br><small>RS, RJ-105</small></td>
+                            <!-- Nested table: a table inside a td -->
+                            <td colspan="2" class="lab-slot">
+                                25VA151 Web Designing<br><small>DDH</small>
+                                <table class="nested">
+                                    <tr>
+                                        <th scope="col">Group</th>
+                                        <th scope="col">Room</th>
+                                    </tr>
+                                    <tr>
+                                        <td>Group-1</td>
+                                        <td>KC-509</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Group-2</td>
+                                        <td>KC-509</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="day">Friday</th>
+                            <td>25AS102<br><small>MR, RJ-106</small></td>
+                            <td>25CS101<br><small>ARS, RJ-106</small></td>
+                            <td colspan="2" class="lab-slot">25EL151 Electrical Lab<br><small>SM, IR, RJ-Basement</small></td>
+                            <td>25AI101<br><small>RS, RJ-106</small></td>
+                            <td>25EL101<br><small>SM, RJ-106</small></td>
+                            <td>25AS101<br><small>VS, RJ-106</small></td>
+                            <td>25AS103<br><small>DSH, RJ-106</small></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p><small>Yellow cells = labs / practicals, blue cell = Mentor-Mentee, grey cell = lunch.</small></p>
+        </section>
+
+
+        <!-- =====================================================
+             ATTENDANCE
+             Notes 2.0.1: thead, tbody, tfoot
+             Notes 2.1: colspan in the footer row
+             Notes 2.2.1: scope="col", scope="row", caption, aria-describedby
+             Notes 3.7: border styles (solid, dashed, dotted, double)
+             ===================================================== -->
+        <section id="attendance">
+            <h2>Attendance</h2>
+            <div id="attendance-info">
+                <p>Subject-wise attendance for Section CSE-7, Semester&nbsp;1.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="attendance" aria-describedby="attendance-info">
+                    <caption>Academic Attendance - Section CSE-7</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Code</th>
+                            <th scope="col">Subject Name</th>
+                            <th scope="col">Total</th>
+                            <th scope="col">Attended</th>
+                            <th scope="col">Absent</th>
+                            <th scope="col">Attendance %</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>25AI101</td><th scope="row">Essentials of AI</th><td>26</td><td>22</td><td>4</td><td>84.62%</td><td class="average">Average</td></tr>
+                        <tr><td>25AS101</td><th scope="row">Applied Physics</th><td>45</td><td>40</td><td>5</td><td>88.89%</td><td class="good">Good</td></tr>
+                        <tr><td>25AS102</td><th scope="row">Linear Algebra and Statistics</th><td>66</td><td>58</td><td>8</td><td>87.88%</td><td class="good">Good</td></tr>
+                        <tr><td>25AS103</td><th scope="row">Environment and Sustainability</th><td>26</td><td>25</td><td>1</td><td>96.15%</td><td class="good">Good</td></tr>
+                        <tr><td>25AS151</td><th scope="row">Physics Lab</th><td>14</td><td>14</td><td>0</td><td>100%</td><td class="good">Good</td></tr>
+                        <tr><td>25CS101</td><th scope="row">Programming in C++</th><td>36</td><td>29</td><td>7</td><td>80.56%</td><td class="average">Average</td></tr>
+                        <tr><td>25CS151</td><th scope="row">Programming in C++ Lab</th><td>12</td><td>12</td><td>0</td><td>100%</td><td class="good">Good</td></tr>
+                        <tr><td>25EC151</td><th scope="row">Electronics Engg. Workshop</th><td>10</td><td>10</td><td>0</td><td>100%</td><td class="good">Good</td></tr>
+                        <tr><td>25EL101</td><th scope="row">Basics of Electrical Engg.</th><td>46</td><td>39</td><td>7</td><td>84.78%</td><td class="average">Average</td></tr>
+                        <tr><td>25EL151</td><th scope="row">Basic Electrical Engg. Lab</th><td>6</td><td>4</td><td>2</td><td>66.67%</td><td class="low">Low</td></tr>
+                        <tr><td>25ME152</td><th scope="row">CAD Lab</th><td>12</td><td>12</td><td>0</td><td>100%</td><td class="good">Good</td></tr>
+                        <tr><td>25MM101</td><th scope="row">Mentor-Mentee</th><td>46</td><td>43</td><td>3</td><td>93.48%</td><td class="good">Good</td></tr>
+                        <tr><td>25VA151</td><th scope="row">Web Designing Workshop-1</th><td>27</td><td>27</td><td>0</td><td>100%</td><td class="good">Good</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th scope="row" colspan="2">Overall Total</th>
+                            <td>372</td>
+                            <td>335</td>
+                            <td>37</td>
+                            <td>90.05%</td>
+                            <td class="good">Good</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             NOTICES
+             Notes 1.3.3: article is a semantic tag
+             Notes 1.5.1: ordered list  |  Notes 1.6.0: hyperlinks, target="_blank"
+             ===================================================== -->
+        <section id="notices">
+            <h2>Notices &amp; Announcements</h2>
+            <p>From the ODD Semester Academic Calendar 2026-27. Dates are tentative and may change as per college notices.</p>
+
+            <article class="notice">
+                <h3>Make-up / PUE Theory Exam</h3>
+                <p><time datetime="2026-12-21">21 - 28 December 2026</time></p>
+                <p>Make-up / PUE theory exams for B.Tech 1st Semester. Answer sheet submission is on 04 January 2027.</p>
+            </article>
+
+            <article class="notice">
+                <h3>Christmas Day</h3>
+                <p><time datetime="2026-12-25">25 December 2026</time></p>
+                <p>The college is closed for Christmas Day.</p>
+            </article>
+
+            <article class="notice">
+                <h3>New Year Holiday</h3>
+                <p><time datetime="2027-01-01">01 January 2027</time></p>
+                <p>The college is closed on New Year. Republic Day holiday follows on 26 January 2027.</p>
+            </article>
+
+            <article class="notice">
+                <h3>End Term Theory Exam</h3>
+                <p><time datetime="2027-01-04">04 - 25 January 2027 (tentative)</time></p>
+                <p>End term semester theory exams for B.Tech 1st Semester start on 04 January 2027.</p>
+            </article>
+
+            <article class="notice">
+                <h3>End Term Practical / Project Viva</h3>
+                <p><time datetime="2027-01-04">04 - 25 January 2027 (tentative)</time></p>
+                <p>End term practical and project viva exams are in the same period. Prepare for the Web Designing viva too!</p>
+            </article>
+
+            <p>
+                More details: <a href="https://www.abes.ac.in" target="_blank">visit the ABES college website</a>
+                or <a href="#contact">ask the help desk</a>.
+            </p>
+        </section>
+
+
+        <!-- =====================================================
+             CONTACT FORM
+             Notes 2.3: form (action, method), input types, label, fieldset, legend
+             Notes 2.4: select, option, optgroup, textarea, buttons
+             Notes 2.5: validation - required, minlength, maxlength, pattern, type="email"
+             action="mailto:..." opens the email app with the message filled in.
+             ===================================================== -->
+        <section id="contact">
+            <h2>Contact / Help</h2>
+            <p>Have a question? Fill in the form below.</p>
+
+            <form action="mailto:helpdesk@example.com" method="post" enctype="text/plain" name="helpform">
+
+                <fieldset>
+                    <legend>Your Details</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" class="field"
+                           placeholder="Enter your full name"
+                           minlength="3" maxlength="50" required>
+
+                    <label for="rollno">Roll Number (10 digits):</label>
+                    <input type="text" id="rollno" name="rollno" class="field"
+                           placeholder="e.g. 2501331234"
+                           pattern="[0-9]{10}" maxlength="10" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" class="field"
+                           placeholder="name@example.com" required>
+
+                    <label>Year:</label>
+                    <input type="radio" id="year1" name="year" value="1st" class="choice" checked>
+                    <label for="year1" class="inline-label">1st</label>
+                    <input type="radio" id="year2" name="year" value="2nd" class="choice">
+                    <label for="year2" class="inline-label">2nd</label>
+                    <input type="radio" id="year3" name="year" value="3rd" class="choice">
+                    <label for="year3" class="inline-label">3rd</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Query</legend>
+
+                    <label for="querytype">Query Type:</label>
+                    <select id="querytype" name="querytype" class="field">
+                        <optgroup label="Academic">
+                            <option value="attendance">Attendance</option>
+                            <option value="timetable">Timetable</option>
+                            <option value="subjects">Subjects</option>
+                        </optgroup>
+                        <optgroup label="Other">
+                            <option value="suggestion">Suggestion</option>
+                            <option value="other">Other</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="meetdate">Preferred Date:</label>
+                    <input type="date" id="meetdate" name="meetdate" class="field">
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" class="field"
+                              placeholder="Write your message here (10-300 characters)"
+                              minlength="10" maxlength="300" required></textarea>
+
+                    <input type="checkbox" id="confirm" name="confirm" class="choice" required>
+                    <label for="confirm" class="inline-label">I confirm that the details above are correct.</label>
+                </fieldset>
+
+                <input type="submit" value="Send Message" class="btn">
+                <input type="reset" value="Clear Form" class="btn btn-reset">
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER  (&copy; and &uarr; are special characters - Notes 1.6.4)
+         ===================================================== -->
+    <footer>
+        <p>&copy; 2026 ABES Engineering College | Web Designing Workshop-I Project (HTML + CSS)</p>
+        <p><a href="#home">Back to top &uarr;</a></p>
+    </footer>
+
+</body>
+</html>
